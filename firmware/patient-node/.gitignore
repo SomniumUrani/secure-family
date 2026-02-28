@@ -1,0 +1,7 @@
+bin/
+*.elf
+*.bin
+generated.*.ld
+*_dev*
+.cache/
+compile_commands.json

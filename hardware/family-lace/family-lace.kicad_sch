@@ -1,0 +1,186 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "73fccba4-a657-4f68-b284-4c06ec0b992e")
+	(paper "A4")
+	(title_block
+		(title "Bracelet RF board")
+		(company "Alan Pedraja")
+	)
+	(lib_symbols)
+	(sheet
+		(at 60.96 170.18)
+		(size 22.86 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "35903d99-e9cd-4864-8e21-2a21401c7e33")
+		(property "Sheetname" "Power"
+			(at 60.96 169.4684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 60.96 193.6246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "family-lace"
+				(path "/73fccba4-a657-4f68-b284-4c06ec0b992e"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 170.18)
+		(size 22.86 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "490400ae-aab1-418c-b93e-837033ca5e22")
+		(property "Sheetname" "MCU"
+			(at 101.6 169.4684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 101.6 194.8946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "family-lace"
+				(path "/73fccba4-a657-4f68-b284-4c06ec0b992e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 140.97 170.18)
+		(size 25.4 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9a6b8cd3-99ba-48ee-8ab4-e2e3a9ae423e")
+		(property "Sheetname" "RF"
+			(at 140.97 169.4684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RF.kicad_sch"
+			(at 140.97 192.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "family-lace"
+				(path "/73fccba4-a657-4f68-b284-4c06ec0b992e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 170.18)
+		(size 22.86 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a41baff8-bf11-4e3f-9062-2dbdf3907067")
+		(property "Sheetname" "OLED"
+			(at 20.32 169.4684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "OLED.kicad_sch"
+			(at 20.32 194.8946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "family-lace"
+				(path "/73fccba4-a657-4f68-b284-4c06ec0b992e"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
