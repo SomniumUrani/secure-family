@@ -9,47 +9,40 @@
 #include "hardware.h"
 #include "data.h"
 
+itc_command ppg;
+struct ppgData_s ppgData;
+uint8_t itcDataBuffer[255];
+volatile uint32_t system_millis = 0;
+
 int main(void) {
 	systemInit();
 	stringUsart("Hi ");
 
-	uint8_t itcDataBuffer[255];
-	itc_command ppg;
-	struct ppgData_s ppgData;
-
 	itcRegisterConfigs(
-			ppgConfigTable, 
-			PPG_CONFIG_TABLE_COUNT, 
-			PPG_CONFIG_TABLE_COL, 
-			PPG_ADDR, 
+			ppgConfigTable,
+			PPG_CONFIG_TABLE_COUNT,
+			PPG_CONFIG_TABLE_COL,
+			PPG_ADDR,
 			I2C1);
 
+	uint32_t last_time_sample = 0;
 	while (1){
-		ppg.address = PPG_READ_REG;
-		ppg.value = 0;
-		i2c_transfer7(I2C1, PPG_ADDR, ppg.rawCmd, 1, itcDataBuffer, 6);
+		if (system_millis - last_time_sample  < 10) goto skip;
+		last_time_sample = system_millis;
+		readPPG();
+		processPPG();
 
-
-		ppgData.red = ((uint32_t)itcDataBuffer[0] << 16) | 
-                        ((uint32_t)itcDataBuffer[1] << 8)  | 
-                         (uint32_t)itcDataBuffer[2];
-        ppgData.red &= 0x03FFFF;
-        ppgData.ired = ((uint32_t)itcDataBuffer[3] << 16) | 
-                              ((uint32_t)itcDataBuffer[4] << 8)  | 
-                               (uint32_t)itcDataBuffer[5];
-        ppgData.ired &= 0x03FFFF;
-
-        stringUsart("R:");
-        stringUsart(byte2text(ppgData.red));
         stringUsart(" IR:");
-        stringUsart(byte2text(ppgData.ired));
-        stringUsart("\r\n"); 
+        stringUsart(u32dec(ppgData.ired));
+        stringUsart(" HR:");
+        stringUsart(u32dec(ppgData.processedHR));
+        stringUsart("\r\n");
 
-		for(volatile int i = 0; i < 500000; i++);
+//		for(volatile int i = 0; i < 500000; i++);
 		gpio_toggle(GPIOC, GPIO13);
+		skip:
+		__asm__("nop");
 	}
 
 	return 1;
 }
-
-

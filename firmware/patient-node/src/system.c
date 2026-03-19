@@ -4,6 +4,8 @@
 #include <libopencm3/stm32/exti.h>
 #include <libopencm3/stm32/f4/nvic.h>
 #include <libopencm3/stm32/i2c.h>
+#include <libopencm3/cm3/nvic.h>
+#include <libopencm3/cm3/systick.h>
 
 #include "system.h"
 
@@ -23,7 +25,7 @@ void systemInit(void){
 	exti_set_trigger(EXTI0, EXTI_TRIGGER_FALLING);
 	exti_enable_request(EXTI0);
 	nvic_enable_irq(NVIC_EXTI0_IRQ);
-	
+
 	//PPG I2C (PB6-7)
 	gpio_mode_setup(GPIO_PORT_B_BASE, GPIO_MODE_AF, GPIO_PUPD_NONE, GPIO6 | GPIO7);
 	gpio_set_af(GPIO_PORT_B_BASE, GPIO_AF4, GPIO6 | GPIO7);
@@ -37,7 +39,7 @@ void systemInit(void){
 	//UART (PA2-3)
 	gpio_mode_setup(GPIO_PORT_A_BASE, GPIO_MODE_AF, GPIO_PUPD_NONE, GPIO2 | GPIO3);
 	gpio_set_af(GPIO_PORT_A_BASE, GPIO_AF7, GPIO2 | GPIO3);
-	
+
 	usart_set_baudrate(USART2, 115200);
     usart_set_databits(USART2, 8);
     usart_set_stopbits(USART2, USART_STOPBITS_1);
@@ -45,6 +47,15 @@ void systemInit(void){
     usart_set_parity(USART2, USART_PARITY_NONE);
     usart_set_flow_control(USART2, USART_FLOWCONTROL_NONE);
 
-	
 	usart_enable(USART2);
+
+	systick_set_clocksource(STK_CSR_CLKSOURCE_AHB);
+    systick_set_reload(rcc_ahb_frequency / 1000 - 1);
+    systick_interrupt_enable();
+    systick_counter_enable();
+}
+
+extern volatile uint32_t system_millis;
+void sys_tick_handler(void) {
+    system_millis++;
 }

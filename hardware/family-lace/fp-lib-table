@@ -1,0 +1,7 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "CPI-1375-80T")(type "KiCad")(uri "${KIPRJMOD}/other-comps/CPI-1375-80T")(options "")(descr ""))
+  (lib (name "TPS")(type "KiCad")(uri "${KIPRJMOD}/other-comps/TPS7A0233DBVR/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "SN")(type "KiCad")(uri "${KIPRJMOD}/other-comps/ul_SN74LVC1G08QDBVRQ1/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "SLIDE")(type "KiCad")(uri "${KIPRJMOD}/other-comps/OS102011MA1QN1/footprints.pretty")(options "")(descr ""))
+)

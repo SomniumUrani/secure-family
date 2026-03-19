@@ -5,6 +5,8 @@
 	(uuid "7fc9d4fb-11ff-41d5-9685-a4445db0f5b0")
 	(paper "A4")
 	(title_block
+		(title "Project Secure Family")
+		(date "2026-03-08")
 		(company "Alan Pedraja")
 	)
 	(lib_symbols
@@ -1571,6 +1573,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 203.2 116.84)
+		(end 234.95 140.97)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid e9211c70-a29e-4690-907c-c75bea61dea3)
+	)
+	(text "Flashing Testpoints"
+		(exclude_from_sim no)
+		(at 219.456 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0999e300-26e6-4be4-b63b-144ba63175d8")
+	)
 	(junction
 		(at 120.65 67.31)
 		(diameter 0)
@@ -1775,6 +1799,28 @@
 		)
 		(uuid "dfec3d4e-99f2-4d0f-bf8b-dc8c9bcb689d")
 	)
+	(global_label "BUTTON1_GPIO"
+		(shape input)
+		(at 105.41 111.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "394d2129-a64f-4b19-8881-3e32738ecce0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.5757 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SWCLK"
 		(shape input)
 		(at 214.63 130.81 180)
@@ -1819,6 +1865,50 @@
 			)
 		)
 	)
+	(global_label "BUZZER_GPIO"
+		(shape input)
+		(at 105.41 134.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "43f2b157-6d91-4a92-89ad-5e728162b84b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 89.5434 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BUTTON2_GPIO"
+		(shape input)
+		(at 105.41 132.08 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4875898d-6c59-480c-82e3-3e803d226a4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.5757 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "3.3v"
 		(shape input)
 		(at 118.11 67.31 180)
@@ -1843,7 +1933,7 @@
 	)
 	(global_label "RF_UART_RX"
 		(shape input)
-		(at 152.4 104.14 0)
+		(at 135.89 88.9 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1853,7 +1943,7 @@
 		)
 		(uuid "5a9fb16a-e44f-401b-a3d5-38e73a2b47b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.8152 104.14 0)
+			(at 150.3052 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1909,7 +1999,7 @@
 	)
 	(global_label "OLED_RESET"
 		(shape input)
-		(at 167.64 110.49 180)
+		(at 105.41 119.38 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1919,7 +2009,7 @@
 		)
 		(uuid "a8254af6-e1b6-4932-8768-9f2d3bfbd9f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 153.1645 110.49 0)
+			(at 90.9345 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1931,66 +2021,66 @@
 	)
 	(global_label "OLED_ON"
 		(shape input)
-		(at 166.37 115.57 180)
+		(at 135.89 121.92 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ab2eb517-50ce-4dd9-9dbf-f78525bd614a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 154.9786 115.57 0)
+			(at 147.2814 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "OLED_SCL"
 		(shape input)
-		(at 167.64 120.65 180)
+		(at 135.89 101.6 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "b40665a1-0aa0-476d-8bf8-4151a5c23a8c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.402 120.65 0)
+			(at 148.128 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "OLED_SDA"
 		(shape input)
-		(at 167.64 125.73 180)
+		(at 135.89 99.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "c33b04ce-6ae2-4ddb-adb1-068d964db54c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.3415 125.73 0)
+			(at 148.1885 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -2019,7 +2109,7 @@
 	)
 	(global_label "RF_UART_TX"
 		(shape input)
-		(at 152.4 101.6 0)
+		(at 135.89 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2029,7 +2119,7 @@
 		)
 		(uuid "f23ff410-e6fc-4b5b-9fb3-5d5c6e95546d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.5128 101.6 0)
+			(at 150.0028 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2132,7 +2222,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 130.81 73.3552 0)
 			(effects
 				(font
@@ -2202,7 +2292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 214.63 130.81 0)
 			(effects
 				(font
@@ -2269,7 +2359,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 119.6848 55.88 0)
 			(effects
 				(font
@@ -2338,7 +2428,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 98.7552 96.52 0)
 			(effects
 				(font
@@ -2730,7 +2820,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32U031C6Ux"
+		(property "Value" "STM32U031C6U6"
 			(at 128.524 153.924 0)
 			(effects
 				(font
@@ -3017,7 +3107,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 214.63 140.97 0)
 			(effects
 				(font
@@ -3083,7 +3173,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 214.63 125.73 0)
 			(effects
 				(font
@@ -3149,7 +3239,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 214.63 135.89 0)
 			(effects
 				(font

@@ -3,7 +3,7 @@ BUILD_DIR = bin
 
 # SHARED_DIR = ../shared
 CFILES = main.c
-CFILES += utils.c system.c
+CFILES += utils.c system.c data.c
 
 
 DEVICE=stm32f411CEU6

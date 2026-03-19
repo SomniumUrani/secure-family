@@ -1,15 +1,15 @@
 #include "utils.h"
+#include "PINOUT_VARIANCE.h"
 
 #include <libopencm3/stm32/usart.h>
 #include <libopencm3/stm32/i2c.h>
 
 void stringUsart(char string[]){
 	while (*string){
-		usart_send_blocking(USART2, *string);
+		usart_send_blocking(DEBUG_USART, *string);
 		string++;
 	}
 }
-
 
 char * byte2text(uint32_t hexByte){
 
@@ -42,4 +42,23 @@ void itcRegisterConfigs(itc_command * table, uint32_t howmany, uint32_t bytes, u
 	for (uint32_t i = 0; i < howmany; i++){
 		i2c_transfer7(i2c, itcAdress, table[i].rawCmd , bytes, NULL, 0);
 	}
+}
+
+char * u32dec(uint32_t num) {
+    static char output[11]; 
+    output[10] = '\0'; // Terminador de string al final
+    int i = 9;
+
+    if (num == 0) {
+        output[i] = '0';
+        return &output[i];
+    }
+
+    while (num > 0) {
+        output[i] = (num % 10) + '0'; // Convertir el número a su carácter ASCII
+        num /= 10;
+        i--;
+    }
+
+    return &output[i + 1];
 }
