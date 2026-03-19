@@ -1,3 +1,5 @@
 *backup*
 _*
 *.lck
+*.kicad_prl
+*~*
