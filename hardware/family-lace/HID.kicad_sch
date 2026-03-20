@@ -6,7 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Project Secure Family")
-		(date "2026-03-08")
+		(date "2026-03-20")
+		(rev "A")
 		(company "Alan Pedraja")
 	)
 	(lib_symbols
@@ -2557,7 +2558,7 @@
 	)
 	(rectangle
 		(start 119.38 41.91)
-		(end 266.7 144.78)
+		(end 271.78 144.78)
 		(stroke
 			(width 0)
 			(type default)
@@ -6294,7 +6295,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GME12864-110"
+		(property "Value" "1597-100015674-ND"
 			(at 248.92 96.5199 0)
 			(effects
 				(font

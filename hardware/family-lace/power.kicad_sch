@@ -6,7 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Project Secure Family")
-		(date "2026-03-08")
+		(date "2026-03-20")
+		(rev "A")
 		(company "Alan Pedraja")
 	)
 	(lib_symbols
@@ -2487,7 +2488,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Battery"
+		(property "Value" "MOLEX_532610271"
 			(at 185.42 121.3484 0)
 			(effects
 				(font
@@ -3019,7 +3020,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Wuerth_450301014042"
+		(property "Value" "OS102011MA1QN1"
 			(at 186.69 107.9499 90)
 			(effects
 				(font
