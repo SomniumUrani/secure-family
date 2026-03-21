@@ -4,3 +4,4 @@ _*
 *.kicad_prl
 *~*
 fp-info-cache
+dev_*
