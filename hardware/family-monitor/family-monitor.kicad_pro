@@ -416,6 +416,18 @@
     [
       "b2fb1916-01fd-4742-bc2b-682094feb9df",
       "MAX"
+    ],
+    [
+      "c4b03971-7e63-4ff9-b548-0e11e22f5394",
+      "MCU"
+    ],
+    [
+      "cdc64366-f6be-4e85-a185-e492c0c99935",
+      "RF"
+    ],
+    [
+      "01482fe1-f769-4e18-9b5c-af2e82b9d0da",
+      "Power"
     ]
   ],
   "text_variables": {}

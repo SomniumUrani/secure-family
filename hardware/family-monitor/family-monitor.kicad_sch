@@ -6,6 +6,48 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
+		(at 123.19 167.64)
+		(size 27.94 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "01482fe1-f769-4e18-9b5c-af2e82b9d0da")
+		(property "Sheetname" "Power"
+			(at 123.19 166.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 123.19 192.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "family-monitor"
+				(path "/56bdc285-002f-4abc-9b6c-66878189197b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 25.4 167.64)
 		(size 24.13 24.13)
 		(exclude_from_sim no)
@@ -43,6 +85,90 @@
 			(project "family-monitor"
 				(path "/56bdc285-002f-4abc-9b6c-66878189197b"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 62.23 167.64)
+		(size 25.4 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c4b03971-7e63-4ff9-b548-0e11e22f5394")
+		(property "Sheetname" "MCU"
+			(at 62.23 166.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 62.23 192.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "family-monitor"
+				(path "/56bdc285-002f-4abc-9b6c-66878189197b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 92.71 167.64)
+		(size 25.4 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cdc64366-f6be-4e85-a185-e492c0c99935")
+		(property "Sheetname" "RF"
+			(at 92.71 166.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RF.kicad_sch"
+			(at 92.71 192.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "family-monitor"
+				(path "/56bdc285-002f-4abc-9b6c-66878189197b"
+					(page "4")
 				)
 			)
 		)
