@@ -524,7 +524,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "../../mechanical/-lace/family-lace.step",
+      "step": "../../../../../normieStuff/Downloads/family-lace.glb",
       "svg": "",
       "vrml": ""
     },

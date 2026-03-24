@@ -490,7 +490,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "../../mechanical/-mon/family-monitor.step",
+      "step": "../../../../../normieStuff/Downloads/family-monitor.glb",
       "svg": "",
       "vrml": ""
     },
