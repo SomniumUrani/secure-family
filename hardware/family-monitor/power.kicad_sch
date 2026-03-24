@@ -1474,7 +1474,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS:SOT_233DBVR_TEX"
+		(property "Footprint" "tps:SOT_233DBVR_TEX"
 			(at 181.61 64.77 0)
 			(effects
 				(font
