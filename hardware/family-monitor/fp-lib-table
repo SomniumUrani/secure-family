@@ -1,6 +1,6 @@
 (fp_lib_table
   (version 7)
-  (lib (name "tps")(type "KiCad")(uri "C:/Users/yh/Desktop/secure-family/hardware/family-lace/other-comps/TPS7A0233DBVR/KiCADv6/footprints.pretty")(options "")(descr ""))
-  (lib (name "max14")(type "KiCad")(uri "C:/Users/yh/Desktop/secure-family/hardware/other-comps/ul_MAX14595ETA-T/KiCADv6/footprints.pretty")(options "")(descr ""))
-  (lib (name "max19")(type "KiCad")(uri "C:/Users/yh/Desktop/secure-family/hardware/other-comps/ul_MAX1921EUT18-T/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "tps")(type "KiCad")(uri "${KIPRJMOD}/../family-lace/other-comps/TPS7A0233DBVR/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "max14")(type "KiCad")(uri "${KIPRJMOD}/other-comps/ul_MAX14595ETA-T/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "max19")(type "KiCad")(uri "${KIPRJMOD}/other-comps/ul_MAX1921EUT18-T/KiCADv6/footprints.pretty")(options "")(descr ""))
 )
