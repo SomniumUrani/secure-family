@@ -1,4 +1,0 @@
-bin/
-*_dev*
-.cache/
-compile_commands.json
