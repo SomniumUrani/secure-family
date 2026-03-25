@@ -5,10 +5,10 @@
 	(uuid "90e38bc2-61a4-4f29-8105-608a6bc51983")
 	(paper "A4")
 	(title_block
-		(title "Project Secure Family")
+		(title "Project Secure Family - Lace")
 		(date "2026-03-20")
 		(rev "A")
-		(company "Alan Pedraja")
+		(company "Somnium Urani")
 	)
 	(lib_symbols
 		(symbol "2026-03-09_02-03-47:TPS7A0233DBVR"
